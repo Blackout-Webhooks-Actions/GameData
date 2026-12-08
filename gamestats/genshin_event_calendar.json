@@ -1,892 +1,892 @@
 {
-    "challenges": [
+  "challenges": [
+    {
+      "id": 0,
+      "name": "Imaginarium Theater",
+      "description": "",
+      "type": "ActTypeRoleCombat",
+      "abyss_detail": null,
+      "double_reward_detail": null,
+      "end_time": "2027-01-01T03:59:59",
+      "end_timestamp": 1798747199,
+      "exploration_detail": null,
+      "is_finished": false,
+      "start_time": "2026-12-01T04:00:00",
+      "start_timestamp": 1796068800,
+      "status": 2,
+      "strategy": "",
+      "stygian_detail": null,
+      "rewards": [
         {
-            "id": 0,
-            "name": "Imaginarium Theater",
-            "description": "",
-            "type": "ActTypeRoleCombat",
-            "abyss_detail": null,
-            "double_reward_detail": null,
-            "end_time": "2027-01-01T03:59:59",
-            "end_timestamp": 1798747199,
-            "exploration_detail": null,
-            "is_finished": null,
-            "start_time": "2026-12-01T04:00:00",
-            "start_timestamp": 1796068800,
-            "status": 2,
-            "strategy": null,
-            "stygian_detail": null,
-            "rewards": [
-                {
-                    "id": 201,
-                    "name": "Primogem",
-                    "homepage_show": true,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a862d7fc50ffe15c045de4f6799a357b.png",
-                    "num": 1000,
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/3485"
-                },
-                {
-                    "id": 105005,
-                    "name": "Sanctifying Elixir",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b9cb6e2b1a75354bb241e2d6079a3c65.png",
-                    "num": 2,
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/6850"
-                },
-                {
-                    "id": 206,
-                    "name": "Toy Medal",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fc4e85aaaff1e9070abd8cadd2d30699.png",
-                    "num": 3,
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/5837"
-                },
-                {
-                    "id": 107012,
-                    "name": "Transient Resin",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/be0487bd0323269f5ac9f5fc885d23e2.png",
-                    "num": 1,
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2955"
-                },
-                {
-                    "id": 105003,
-                    "name": "Sanctifying Essence",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/072e0e7314f48321b34d056a6a1d8ef6.png",
-                    "num": 26,
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1262"
-                },
-                {
-                    "id": 202,
-                    "name": "Mora",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fb7fc53d0cdd0ddeefda020fb16f92e7.png",
-                    "num": 600000,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/757"
-                },
-                {
-                    "id": 104372,
-                    "name": "Guide to Glory",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/49c17985b5f79430cf0e3950cf4916a5.png",
-                    "num": 6,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11351"
-                },
-                {
-                    "id": 104369,
-                    "name": "Guide to Fortitude",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/329c050a11f93509778db724521be91a.png",
-                    "num": 6,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11348"
-                },
-                {
-                    "id": 104366,
-                    "name": "Guide to Charity",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/ae44b2c8f34c7de009f074a36459cd62.png",
-                    "num": 6,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11345"
-                },
-                {
-                    "id": 105002,
-                    "name": "Sanctifying Unction",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f8783369f7417e8f52d81747a3ea183e.png",
-                    "num": 28,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1261"
-                },
-                {
-                    "id": 104371,
-                    "name": "Teachings of Glory",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/00ae71d14d5503c7e7fef5fd5596e7d1.png",
-                    "num": 12,
-                    "rarity": 2,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11350"
-                },
-                {
-                    "id": 104368,
-                    "name": "Teachings of Fortitude",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/9abd23bda582f9f7321ec67892fdc4a8.png",
-                    "num": 12,
-                    "rarity": 2,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11347"
-                },
-                {
-                    "id": 104365,
-                    "name": "Teachings of Charity",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/942bd75944577b6a2924cdc633512970.png",
-                    "num": 12,
-                    "rarity": 2,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11344"
-                }
-            ],
-            "theater_detail": {
-                "has_data": null,
-                "max_round": null,
-                "unlocked": true
-            }
+          "id": 201,
+          "name": "Primogem",
+          "homepage_show": true,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a862d7fc50ffe15c045de4f6799a357b.png",
+          "num": 1000,
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/3485"
         },
         {
-            "id": 0,
-            "name": "Abyssal Moon Spire",
-            "description": "",
-            "type": "ActTypeTower",
-            "double_reward_detail": null,
-            "end_time": "2026-12-16T03:59:59",
-            "end_timestamp": 1797364799,
-            "exploration_detail": null,
-            "is_finished": null,
-            "start_time": "2026-11-16T04:00:00",
-            "start_timestamp": 1794772800,
-            "status": 2,
-            "strategy": null,
-            "stygian_detail": null,
-            "theater_detail": null,
-            "rewards": [
-                {
-                    "id": 201,
-                    "name": "Primogem",
-                    "homepage_show": true,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a862d7fc50ffe15c045de4f6799a357b.png",
-                    "num": 800,
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/3485"
-                },
-                {
-                    "id": 117031,
-                    "name": "Domain Reliquary: Tier I",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8ee2288648c40774aa87b3e90455b79b.png",
-                    "num": 4,
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/5670"
-                },
-                {
-                    "id": 104003,
-                    "name": "Hero's Wit",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/83c367f4bc16c7b4f1d93a25fd828cd6.png",
-                    "num": 24,
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/475"
-                },
-                {
-                    "id": 117030,
-                    "name": "Domain Reliquary: Tier II",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a961b5577eafc005d199f1d2f0b595d7.png",
-                    "num": 8,
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/5671"
-                },
-                {
-                    "id": 104002,
-                    "name": "Adventurer's Experience",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/3190775877db6975feb2aefdff7ef963.png",
-                    "num": 42,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/303"
-                },
-                {
-                    "id": 104013,
-                    "name": "Mystic Enhancement Ore",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8f5a55008fb5b959c359563220890b6f.png",
-                    "num": 72,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1327"
-                },
-                {
-                    "id": 202,
-                    "name": "Mora",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fb7fc53d0cdd0ddeefda020fb16f92e7.png",
-                    "num": 585000,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/757"
-                }
-            ],
-            "abyss_detail": {
-                "has_data": null,
-                "max_star": null,
-                "total_star": 36,
-                "unlocked": true
-            }
-        }
-    ],
-    "character_banners": [
-        {
-            "id": 242,
-            "name": "Character Event Wish",
-            "type": 1,
-            "end_time": "2026-12-15T14:59:59",
-            "end_timestamp": 1797317999,
-            "jump_url": null,
-            "pool_status": 2,
-            "start_time": "2026-11-24T18:00:00",
-            "start_timestamp": 1795514400,
-            "version": "7.2",
-            "characters": [
-                {
-                    "id": 10000126,
-                    "name": "Zibai",
-                    "element": "Geo",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6966dc8c/b7ea76f3f77eec4997dad6576c183939.png",
-                    "rarity": 5
-                },
-                {
-                    "id": 10000127,
-                    "name": "Illuga",
-                    "element": "Geo",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6966dc8c/64666707baedabc3e6a7d80738d24730.png",
-                    "rarity": 4
-                },
-                {
-                    "id": 10000121,
-                    "name": "Aino",
-                    "element": "Hydro",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/68c0b17a/cfec735e9e867016be94f500e9dae122.png",
-                    "rarity": 4
-                },
-                {
-                    "id": 10000027,
-                    "name": "Ningguang",
-                    "element": "Geo",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/699e3449/3ae1f1d40773cd13d361e329a7efd887.png",
-                    "rarity": 4
-                }
-            ],
-            "weapons": null
+          "id": 105005,
+          "name": "Sanctifying Elixir",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b9cb6e2b1a75354bb241e2d6079a3c65.png",
+          "num": 2,
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/6850"
         },
         {
-            "id": 243,
-            "name": "Character Event Wish 2",
-            "type": 1,
-            "end_time": "2026-12-15T14:59:59",
-            "end_timestamp": 1797317999,
-            "jump_url": null,
-            "pool_status": 2,
-            "start_time": "2026-11-24T18:00:00",
-            "start_timestamp": 1795514400,
-            "version": "7.2",
-            "characters": [
-                {
-                    "id": 10000130,
-                    "name": "Linnea",
-                    "element": "Geo",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/69d58c7d/d1c44e49e1fcfdf9474ba6c2d2c9369d.png",
-                    "rarity": 5
-                },
-                {
-                    "id": 10000127,
-                    "name": "Illuga",
-                    "element": "Geo",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6966dc8c/64666707baedabc3e6a7d80738d24730.png",
-                    "rarity": 4
-                },
-                {
-                    "id": 10000121,
-                    "name": "Aino",
-                    "element": "Hydro",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/68c0b17a/cfec735e9e867016be94f500e9dae122.png",
-                    "rarity": 4
-                },
-                {
-                    "id": 10000027,
-                    "name": "Ningguang",
-                    "element": "Geo",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/699e3449/3ae1f1d40773cd13d361e329a7efd887.png",
-                    "rarity": 4
-                }
-            ],
-            "weapons": null
-        }
-    ],
-    "chronicled_banners": [
-        {
-            "id": 245,
-            "name": "Chronicled Wish / Lightrace Wish",
-            "type": 3,
-            "end_time": "2026-12-15T14:59:59",
-            "end_timestamp": 1797317999,
-            "jump_url": null,
-            "pool_status": 2,
-            "start_time": "2026-11-24T18:00:00",
-            "start_timestamp": 1795514400,
-            "version": "7.2",
-            "characters": [
-                {
-                    "id": 10000111,
-                    "name": "Varesa",
-                    "element": "Electro",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67e3357c/34596fcb08c5c4b4e91379507e75dba7.png",
-                    "rarity": 5
-                },
-                {
-                    "id": 10000104,
-                    "name": "Chasca",
-                    "element": "Anemo",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/c009627a0c0289646a10d41779001b9d.png",
-                    "rarity": 5
-                },
-                {
-                    "id": 10000103,
-                    "name": "Xilonen",
-                    "element": "Geo",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7c047dce3a1be70baa30f28111222e38.png",
-                    "rarity": 5
-                },
-                {
-                    "id": 10000102,
-                    "name": "Mualani",
-                    "element": "Hydro",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/1fa9d9e4780785e7ab6c2ac10e556527.png",
-                    "rarity": 5
-                },
-                {
-                    "id": 10000101,
-                    "name": "Kinich",
-                    "element": "Dendro",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/ec67809641b4f1d2d2e87bc0e1e88b93.png",
-                    "rarity": 5
-                }
-            ],
-            "weapons": [
-                {
-                    "id": 14519,
-                    "name": "Vivid Notions",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67e3357c/db3c23247fa556442b7d1fdd5e4a4fb6.png",
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/7588"
-                },
-                {
-                    "id": 15514,
-                    "name": "Astral Vulture's Crimson Plumage",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/afac47d999995ce3577c7034ff277c44.png",
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/7116"
-                },
-                {
-                    "id": 11516,
-                    "name": "Peak Patrol Song",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/192f70211e4456786ebb3cb0c9222e43.png",
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/7029"
-                },
-                {
-                    "id": 14516,
-                    "name": "Surf's Up",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/ad90ce11f6af2cf1db44380af745e4ec.png",
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/6546"
-                },
-                {
-                    "id": 12513,
-                    "name": "Fang of the Mountain King",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a9184535c8743e8da52fa2debd54f7d8.png",
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/6545"
-                }
-            ]
-        }
-    ],
-    "events": [
-        {
-            "id": 466,
-            "name": "Stygian Onslaught",
-            "description": "A strange Ley Line Disturbance has once again appeared, this time in Liyue's Sal Terrae. You must breach the depths of this unpredictable Domain, for only by defeating powerful foes can the turmoil be quelled... Of course, where danger awaits, so too do extraordinary treasures...",
-            "type": "ActTypeHardChallenge",
-            "abyss_detail": null,
-            "double_reward_detail": null,
-            "end_time": "2026-12-15T03:59:59",
-            "end_timestamp": 1797278399,
-            "exploration_detail": null,
-            "is_finished": null,
-            "start_time": "2026-11-11T10:00:00",
-            "start_timestamp": 1794362400,
-            "status": 2,
-            "strategy": null,
-            "theater_detail": null,
-            "rewards": [
-                {
-                    "id": 201,
-                    "name": "Primogem",
-                    "homepage_show": true,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a862d7fc50ffe15c045de4f6799a357b.png",
-                    "num": 450,
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/3485"
-                },
-                {
-                    "id": 105006,
-                    "name": "Dust of Enlightenment",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6851f37b/fab4da768f6f2f23f065ccd7ac1efce5.png",
-                    "num": 3,
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/7794"
-                },
-                {
-                    "id": 341002,
-                    "name": "Radiant Phantasm: Sublimation",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6851f37b/ad486c0d6c53f70894a762f883d18f4d.png",
-                    "num": 1,
-                    "rarity": 5,
-                    "wiki_url": null
-                },
-                {
-                    "id": 341001,
-                    "name": "Radiant Phantasm",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6851f37b/63f43673861c8fc25221d717fb8752d6.png",
-                    "num": 1,
-                    "rarity": 4,
-                    "wiki_url": null
-                },
-                {
-                    "id": 104003,
-                    "name": "Hero's Wit",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/83c367f4bc16c7b4f1d93a25fd828cd6.png",
-                    "num": null,
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/475"
-                },
-                {
-                    "id": 202,
-                    "name": "Mora",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fb7fc53d0cdd0ddeefda020fb16f92e7.png",
-                    "num": null,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/757"
-                }
-            ],
-            "stygian_detail": {
-                "difficulty": null,
-                "icon": null,
-                "time_used": null,
-                "unlocked": true,
-                "disturbance_outbreak": {
-                    "max_progress": null,
-                    "progress": null
-                }
-            }
+          "id": 206,
+          "name": "Toy Medal",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fc4e85aaaff1e9070abd8cadd2d30699.png",
+          "num": 3,
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/5837"
         },
         {
-            "id": 465,
-            "name": "The Grand Defense: Defy the Unjust Judgment",
-            "description": "The Nail of Retribution has descended, and the Holy Soil phenomenon is spreading across Teyvat, throwing one region after another into crisis.\nThe seven nations are now joining forces, mobilizing every resource at their disposal to push back the disasters erupting on all fronts...",
-            "type": "ActTypeOther",
-            "abyss_detail": null,
-            "double_reward_detail": null,
-            "end_time": "2026-12-16T07:00:00",
-            "end_timestamp": 1797375600,
-            "exploration_detail": null,
-            "is_finished": null,
-            "start_time": "2026-11-04T07:00:00",
-            "start_timestamp": 1793746800,
-            "status": 2,
-            "strategy": null,
-            "stygian_detail": null,
-            "theater_detail": null,
-            "rewards": [
-                {
-                    "id": 201,
-                    "name": "Primogem",
-                    "homepage_show": true,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a862d7fc50ffe15c045de4f6799a357b.png",
-                    "num": 920,
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/3485"
-                },
-                {
-                    "id": 104319,
-                    "name": "Crown of Insight",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/bf059be872ce72f035e3df38da065e89.png",
-                    "num": 1,
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/900"
-                },
-                {
-                    "id": 0,
-                    "name": "Characters",
-                    "homepage_show": null,
-                    "icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2024/12/27/38c54279882f4a679eb608074d87bf90_2005834610169435341.png",
-                    "num": 1,
-                    "rarity": 4,
-                    "wiki_url": null
-                },
-                {
-                    "id": 104367,
-                    "name": "Philosophies of Charity",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/5e227495a62339011ab02c041551e46a.png",
-                    "num": 3,
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11346"
-                },
-                {
-                    "id": 104370,
-                    "name": "Philosophies of Fortitude",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/75329609072fc38e4f79bcee041cc7a5.png",
-                    "num": 3,
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11349"
-                },
-                {
-                    "id": 104373,
-                    "name": "Philosophies of Glory",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/fb08cfc19116cca0bf99e3cdb921e40b.png",
-                    "num": 3,
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11352"
-                },
-                {
-                    "id": 104003,
-                    "name": "Hero's Wit",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/83c367f4bc16c7b4f1d93a25fd828cd6.png",
-                    "num": null,
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/475"
-                },
-                {
-                    "id": 104112,
-                    "name": "Agnidus Agate Fragment",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b53db4ba6c9a4840e7b844f46703fd21.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1099"
-                },
-                {
-                    "id": 104122,
-                    "name": "Varunada Lazurite Fragment",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fc3a89a644e48b89bc5464dff55039af.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1036"
-                },
-                {
-                    "id": 104132,
-                    "name": "Nagadus Emerald Fragment",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/464d55a8e7a90bd94e6cdce783805959.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2678"
-                },
-                {
-                    "id": 104142,
-                    "name": "Vajrada Amethyst Fragment",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/aed02c6795884973a597c86d2507f5b2.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/904"
-                },
-                {
-                    "id": 104152,
-                    "name": "Vayuda Turquoise Fragment",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/c3c8fe02bd7778a9e9e2befc1835c51c.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1495"
-                },
-                {
-                    "id": 104162,
-                    "name": "Shivada Jade Fragment",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f8b6ce7f096e294231cef28326cb6683.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/410"
-                },
-                {
-                    "id": 104172,
-                    "name": "Prithiva Topaz Fragment",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/0949ad6d7c3e8f3bd577b30f5f2aa283.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/446"
-                },
-                {
-                    "id": 104321,
-                    "name": "Guide to Transience",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/560265533039bb10bd5c776f85d914b4.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/123"
-                },
-                {
-                    "id": 104324,
-                    "name": "Guide to Elegance",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/63a24b47087709c6a98bdff06c748150.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/194"
-                },
-                {
-                    "id": 104327,
-                    "name": "Guide to Light",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/63ea68cedc49998266009ae04a82dd79.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/91"
-                },
-                {
-                    "id": 104330,
-                    "name": "Guide to Admonition",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/07404aab6b0afa78286a38ea1f70f89b.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2684"
-                },
-                {
-                    "id": 104333,
-                    "name": "Guide to Ingenuity",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/e3fa5b7168ad455158aa812db13b91d9.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2687"
-                },
-                {
-                    "id": 104336,
-                    "name": "Guide to Praxis",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/6cd3275b325388840b8239b03a38b5d9.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2690"
-                },
-                {
-                    "id": 104348,
-                    "name": "Guide to Contention",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b098bbd379a05fefda6e59dcacf4e8e7.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/6631"
-                },
-                {
-                    "id": 104351,
-                    "name": "Guide to Kindling",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/489bb2ef7a705feb69ea9e374d4ce404.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/6634"
-                },
-                {
-                    "id": 104354,
-                    "name": "Guide to Conflict",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7c35153f90364d02c80bd87323fea592.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/6637"
-                },
-                {
-                    "id": 104366,
-                    "name": "Guide to Charity",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/ae44b2c8f34c7de009f074a36459cd62.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11345"
-                },
-                {
-                    "id": 104369,
-                    "name": "Guide to Fortitude",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/329c050a11f93509778db724521be91a.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11348"
-                },
-                {
-                    "id": 104372,
-                    "name": "Guide to Glory",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/49c17985b5f79430cf0e3950cf4916a5.png",
-                    "num": 3,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11351"
-                },
-                {
-                    "id": 104013,
-                    "name": "Mystic Enhancement Ore",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8f5a55008fb5b959c359563220890b6f.png",
-                    "num": null,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1327"
-                },
-                {
-                    "id": 105002,
-                    "name": "Sanctifying Unction",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f8783369f7417e8f52d81747a3ea183e.png",
-                    "num": null,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1261"
-                },
-                {
-                    "id": 202,
-                    "name": "Mora",
-                    "homepage_show": null,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fb7fc53d0cdd0ddeefda020fb16f92e7.png",
-                    "num": null,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/757"
-                }
-            ]
+          "id": 107012,
+          "name": "Transient Resin",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/be0487bd0323269f5ac9f5fc885d23e2.png",
+          "num": 1,
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2955"
         },
         {
-            "id": 464,
-            "name": "Ley Line Overflow",
-            "description": "",
-            "type": "ActTypeDouble",
-            "abyss_detail": null,
-            "end_time": "2026-12-14T03:59:59",
-            "end_timestamp": 1797191999,
-            "exploration_detail": null,
-            "is_finished": null,
-            "start_time": "2026-12-07T04:00:00",
-            "start_timestamp": 1796587200,
-            "status": 2,
-            "strategy": null,
-            "stygian_detail": null,
-            "theater_detail": null,
-            "rewards": null,
-            "double_reward_detail": {
-                "remaining": 3,
-                "total": 3
-            }
+          "id": 105003,
+          "name": "Sanctifying Essence",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/072e0e7314f48321b34d056a6a1d8ef6.png",
+          "num": 26,
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1262"
         },
         {
-            "id": 470,
-            "name": "The Forge Realm's Temper: Endless Swarm",
-            "description": "",
-            "type": "ActTypeOther",
-            "abyss_detail": null,
-            "double_reward_detail": null,
-            "end_time": "2026-12-16T07:00:00",
-            "end_timestamp": 1797375600,
-            "exploration_detail": null,
-            "is_finished": null,
-            "start_time": "2026-11-04T07:00:00",
-            "start_timestamp": 1793746800,
-            "status": 2,
-            "strategy": null,
-            "stygian_detail": null,
-            "theater_detail": null,
-            "rewards": [
-                {
-                    "id": 107021,
-                    "name": "Lucky Coin",
-                    "homepage_show": true,
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/bddb5ec01f91494e65157d2201c2a165.png",
-                    "num": 8000,
-                    "rarity": 3,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/3333"
-                }
-            ]
-        }
-    ],
-    "weapon_banners": [
+          "id": 202,
+          "name": "Mora",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fb7fc53d0cdd0ddeefda020fb16f92e7.png",
+          "num": 600000,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/757"
+        },
         {
-            "id": 244,
-            "name": "Weapon Event Wish",
-            "type": 2,
-            "end_time": "2026-12-15T14:59:59",
-            "end_timestamp": 1797317999,
-            "jump_url": null,
-            "pool_status": 2,
-            "start_time": "2026-11-24T18:00:00",
-            "start_timestamp": 1795514400,
-            "version": "7.2",
-            "characters": null,
-            "weapons": [
-                {
-                    "id": 11519,
-                    "name": "Lightbearing Moonshard",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6966dc8c/fa2ac4d5a0238fb674c44670652fc284.png",
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/9249"
-                },
-                {
-                    "id": 15516,
-                    "name": "Golden Frostbound Oath",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/69d58c7d/f2f6618938b4163623b68daf1b165fe0.png",
-                    "rarity": 5,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/10547"
-                },
-                {
-                    "id": 12427,
-                    "name": "Portable Power Saw",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f849ee063b4aafdf78deae9ef0cbf39f.png",
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/4335"
-                },
-                {
-                    "id": 15427,
-                    "name": "Range Gauge",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/52be43b8c0cdd1fa06c1a756777a6e93.png",
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/4337"
-                },
-                {
-                    "id": 11403,
-                    "name": "Sacrificial Sword",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8d40dcb0e8e25ad6c5940095fa6984ab.png",
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2003"
-                },
-                {
-                    "id": 13407,
-                    "name": "Favonius Lance",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2021"
-                },
-                {
-                    "id": 14409,
-                    "name": "Eye of Perception",
-                    "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/811ff594eebe6cc05f12e02662803239.png",
-                    "rarity": 4,
-                    "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1980"
-                }
-            ]
+          "id": 104372,
+          "name": "Guide to Glory",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/49c17985b5f79430cf0e3950cf4916a5.png",
+          "num": 6,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11351"
+        },
+        {
+          "id": 104369,
+          "name": "Guide to Fortitude",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/329c050a11f93509778db724521be91a.png",
+          "num": 6,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11348"
+        },
+        {
+          "id": 104366,
+          "name": "Guide to Charity",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/ae44b2c8f34c7de009f074a36459cd62.png",
+          "num": 6,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11345"
+        },
+        {
+          "id": 105002,
+          "name": "Sanctifying Unction",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f8783369f7417e8f52d81747a3ea183e.png",
+          "num": 28,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1261"
+        },
+        {
+          "id": 104371,
+          "name": "Teachings of Glory",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/00ae71d14d5503c7e7fef5fd5596e7d1.png",
+          "num": 12,
+          "rarity": 2,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11350"
+        },
+        {
+          "id": 104368,
+          "name": "Teachings of Fortitude",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/9abd23bda582f9f7321ec67892fdc4a8.png",
+          "num": 12,
+          "rarity": 2,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11347"
+        },
+        {
+          "id": 104365,
+          "name": "Teachings of Charity",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/942bd75944577b6a2924cdc633512970.png",
+          "num": 12,
+          "rarity": 2,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11344"
         }
-    ]
+      ],
+      "theater_detail": {
+        "has_data": false,
+        "max_round": 0,
+        "unlocked": true
+      }
+    },
+    {
+      "id": 0,
+      "name": "Abyssal Moon Spire",
+      "description": "",
+      "type": "ActTypeTower",
+      "double_reward_detail": null,
+      "end_time": "2026-12-16T03:59:59",
+      "end_timestamp": 1797364799,
+      "exploration_detail": null,
+      "is_finished": false,
+      "start_time": "2026-11-16T04:00:00",
+      "start_timestamp": 1794772800,
+      "status": 2,
+      "strategy": "",
+      "stygian_detail": null,
+      "theater_detail": null,
+      "rewards": [
+        {
+          "id": 201,
+          "name": "Primogem",
+          "homepage_show": true,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a862d7fc50ffe15c045de4f6799a357b.png",
+          "num": 800,
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/3485"
+        },
+        {
+          "id": 117031,
+          "name": "Domain Reliquary: Tier I",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8ee2288648c40774aa87b3e90455b79b.png",
+          "num": 4,
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/5670"
+        },
+        {
+          "id": 104003,
+          "name": "Hero's Wit",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/83c367f4bc16c7b4f1d93a25fd828cd6.png",
+          "num": 24,
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/475"
+        },
+        {
+          "id": 117030,
+          "name": "Domain Reliquary: Tier II",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a961b5577eafc005d199f1d2f0b595d7.png",
+          "num": 8,
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/5671"
+        },
+        {
+          "id": 104002,
+          "name": "Adventurer's Experience",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/3190775877db6975feb2aefdff7ef963.png",
+          "num": 42,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/303"
+        },
+        {
+          "id": 104013,
+          "name": "Mystic Enhancement Ore",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8f5a55008fb5b959c359563220890b6f.png",
+          "num": 72,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1327"
+        },
+        {
+          "id": 202,
+          "name": "Mora",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fb7fc53d0cdd0ddeefda020fb16f92e7.png",
+          "num": 585000,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/757"
+        }
+      ],
+      "abyss_detail": {
+        "has_data": false,
+        "max_star": 0,
+        "total_star": 36,
+        "unlocked": true
+      }
+    }
+  ],
+  "character_banners": [
+    {
+      "id": 242,
+      "name": "Character Event Wish",
+      "type": 1,
+      "end_time": "2026-12-15T14:59:59",
+      "end_timestamp": 1797317999,
+      "jump_url": "",
+      "pool_status": 2,
+      "start_time": "2026-11-24T18:00:00",
+      "start_timestamp": 1795514400,
+      "version": "7.2",
+      "characters": [
+        {
+          "id": 10000126,
+          "name": "Zibai",
+          "element": "Geo",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6966dc8c/b7ea76f3f77eec4997dad6576c183939.png",
+          "rarity": 5
+        },
+        {
+          "id": 10000127,
+          "name": "Illuga",
+          "element": "Geo",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6966dc8c/64666707baedabc3e6a7d80738d24730.png",
+          "rarity": 4
+        },
+        {
+          "id": 10000121,
+          "name": "Aino",
+          "element": "Hydro",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/68c0b17a/cfec735e9e867016be94f500e9dae122.png",
+          "rarity": 4
+        },
+        {
+          "id": 10000027,
+          "name": "Ningguang",
+          "element": "Geo",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/699e3449/3ae1f1d40773cd13d361e329a7efd887.png",
+          "rarity": 4
+        }
+      ],
+      "weapons": []
+    },
+    {
+      "id": 243,
+      "name": "Character Event Wish 2",
+      "type": 1,
+      "end_time": "2026-12-15T14:59:59",
+      "end_timestamp": 1797317999,
+      "jump_url": "",
+      "pool_status": 2,
+      "start_time": "2026-11-24T18:00:00",
+      "start_timestamp": 1795514400,
+      "version": "7.2",
+      "characters": [
+        {
+          "id": 10000130,
+          "name": "Linnea",
+          "element": "Geo",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/69d58c7d/d1c44e49e1fcfdf9474ba6c2d2c9369d.png",
+          "rarity": 5
+        },
+        {
+          "id": 10000127,
+          "name": "Illuga",
+          "element": "Geo",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6966dc8c/64666707baedabc3e6a7d80738d24730.png",
+          "rarity": 4
+        },
+        {
+          "id": 10000121,
+          "name": "Aino",
+          "element": "Hydro",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/68c0b17a/cfec735e9e867016be94f500e9dae122.png",
+          "rarity": 4
+        },
+        {
+          "id": 10000027,
+          "name": "Ningguang",
+          "element": "Geo",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/699e3449/3ae1f1d40773cd13d361e329a7efd887.png",
+          "rarity": 4
+        }
+      ],
+      "weapons": []
+    }
+  ],
+  "chronicled_banners": [
+    {
+      "id": 245,
+      "name": "Chronicled Wish / Lightrace Wish",
+      "type": 3,
+      "end_time": "2026-12-15T14:59:59",
+      "end_timestamp": 1797317999,
+      "jump_url": "",
+      "pool_status": 2,
+      "start_time": "2026-11-24T18:00:00",
+      "start_timestamp": 1795514400,
+      "version": "7.2",
+      "characters": [
+        {
+          "id": 10000111,
+          "name": "Varesa",
+          "element": "Electro",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67e3357c/34596fcb08c5c4b4e91379507e75dba7.png",
+          "rarity": 5
+        },
+        {
+          "id": 10000104,
+          "name": "Chasca",
+          "element": "Anemo",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/c009627a0c0289646a10d41779001b9d.png",
+          "rarity": 5
+        },
+        {
+          "id": 10000103,
+          "name": "Xilonen",
+          "element": "Geo",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7c047dce3a1be70baa30f28111222e38.png",
+          "rarity": 5
+        },
+        {
+          "id": 10000102,
+          "name": "Mualani",
+          "element": "Hydro",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/1fa9d9e4780785e7ab6c2ac10e556527.png",
+          "rarity": 5
+        },
+        {
+          "id": 10000101,
+          "name": "Kinich",
+          "element": "Dendro",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/ec67809641b4f1d2d2e87bc0e1e88b93.png",
+          "rarity": 5
+        }
+      ],
+      "weapons": [
+        {
+          "id": 14519,
+          "name": "Vivid Notions",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67e3357c/db3c23247fa556442b7d1fdd5e4a4fb6.png",
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/7588"
+        },
+        {
+          "id": 15514,
+          "name": "Astral Vulture's Crimson Plumage",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/afac47d999995ce3577c7034ff277c44.png",
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/7116"
+        },
+        {
+          "id": 11516,
+          "name": "Peak Patrol Song",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/192f70211e4456786ebb3cb0c9222e43.png",
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/7029"
+        },
+        {
+          "id": 14516,
+          "name": "Surf's Up",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/ad90ce11f6af2cf1db44380af745e4ec.png",
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/6546"
+        },
+        {
+          "id": 12513,
+          "name": "Fang of the Mountain King",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a9184535c8743e8da52fa2debd54f7d8.png",
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/6545"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": 466,
+      "name": "Stygian Onslaught",
+      "description": "A strange Ley Line Disturbance has once again appeared, this time in Liyue's Sal Terrae. You must breach the depths of this unpredictable Domain, for only by defeating powerful foes can the turmoil be quelled... Of course, where danger awaits, so too do extraordinary treasures...",
+      "type": "ActTypeHardChallenge",
+      "abyss_detail": null,
+      "double_reward_detail": null,
+      "end_time": "2026-12-15T03:59:59",
+      "end_timestamp": 1797278399,
+      "exploration_detail": null,
+      "is_finished": false,
+      "start_time": "2026-11-11T10:00:00",
+      "start_timestamp": 1794362400,
+      "status": 2,
+      "strategy": "",
+      "theater_detail": null,
+      "rewards": [
+        {
+          "id": 201,
+          "name": "Primogem",
+          "homepage_show": true,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a862d7fc50ffe15c045de4f6799a357b.png",
+          "num": 450,
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/3485"
+        },
+        {
+          "id": 105006,
+          "name": "Dust of Enlightenment",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6851f37b/fab4da768f6f2f23f065ccd7ac1efce5.png",
+          "num": 3,
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/7794"
+        },
+        {
+          "id": 341002,
+          "name": "Radiant Phantasm: Sublimation",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6851f37b/ad486c0d6c53f70894a762f883d18f4d.png",
+          "num": 1,
+          "rarity": 5,
+          "wiki_url": ""
+        },
+        {
+          "id": 341001,
+          "name": "Radiant Phantasm",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6851f37b/63f43673861c8fc25221d717fb8752d6.png",
+          "num": 1,
+          "rarity": 4,
+          "wiki_url": ""
+        },
+        {
+          "id": 104003,
+          "name": "Hero's Wit",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/83c367f4bc16c7b4f1d93a25fd828cd6.png",
+          "num": 0,
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/475"
+        },
+        {
+          "id": 202,
+          "name": "Mora",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fb7fc53d0cdd0ddeefda020fb16f92e7.png",
+          "num": 0,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/757"
+        }
+      ],
+      "stygian_detail": {
+        "difficulty": 0,
+        "icon": "",
+        "time_used": 0,
+        "unlocked": true,
+        "disturbance_outbreak": {
+          "max_progress": 0,
+          "progress": 0
+        }
+      }
+    },
+    {
+      "id": 465,
+      "name": "The Grand Defense: Defy the Unjust Judgment",
+      "description": "The Nail of Retribution has descended, and the Holy Soil phenomenon is spreading across Teyvat, throwing one region after another into crisis.\nThe seven nations are now joining forces, mobilizing every resource at their disposal to push back the disasters erupting on all fronts...",
+      "type": "ActTypeOther",
+      "abyss_detail": null,
+      "double_reward_detail": null,
+      "end_time": "2026-12-16T07:00:00",
+      "end_timestamp": 1797375600,
+      "exploration_detail": null,
+      "is_finished": false,
+      "start_time": "2026-11-04T07:00:00",
+      "start_timestamp": 1793746800,
+      "status": 2,
+      "strategy": "",
+      "stygian_detail": null,
+      "theater_detail": null,
+      "rewards": [
+        {
+          "id": 201,
+          "name": "Primogem",
+          "homepage_show": true,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a862d7fc50ffe15c045de4f6799a357b.png",
+          "num": 920,
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/3485"
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/bf059be872ce72f035e3df38da065e89.png",
+          "num": 1,
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/900"
+        },
+        {
+          "id": 0,
+          "name": "Characters",
+          "homepage_show": false,
+          "icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2024/12/27/38c54279882f4a679eb608074d87bf90_2005834610169435341.png",
+          "num": 1,
+          "rarity": 4,
+          "wiki_url": ""
+        },
+        {
+          "id": 104367,
+          "name": "Philosophies of Charity",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/5e227495a62339011ab02c041551e46a.png",
+          "num": 3,
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11346"
+        },
+        {
+          "id": 104370,
+          "name": "Philosophies of Fortitude",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/75329609072fc38e4f79bcee041cc7a5.png",
+          "num": 3,
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11349"
+        },
+        {
+          "id": 104373,
+          "name": "Philosophies of Glory",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/fb08cfc19116cca0bf99e3cdb921e40b.png",
+          "num": 3,
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11352"
+        },
+        {
+          "id": 104003,
+          "name": "Hero's Wit",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/83c367f4bc16c7b4f1d93a25fd828cd6.png",
+          "num": 0,
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/475"
+        },
+        {
+          "id": 104112,
+          "name": "Agnidus Agate Fragment",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b53db4ba6c9a4840e7b844f46703fd21.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1099"
+        },
+        {
+          "id": 104122,
+          "name": "Varunada Lazurite Fragment",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fc3a89a644e48b89bc5464dff55039af.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1036"
+        },
+        {
+          "id": 104132,
+          "name": "Nagadus Emerald Fragment",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/464d55a8e7a90bd94e6cdce783805959.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2678"
+        },
+        {
+          "id": 104142,
+          "name": "Vajrada Amethyst Fragment",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/aed02c6795884973a597c86d2507f5b2.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/904"
+        },
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/c3c8fe02bd7778a9e9e2befc1835c51c.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1495"
+        },
+        {
+          "id": 104162,
+          "name": "Shivada Jade Fragment",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f8b6ce7f096e294231cef28326cb6683.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/410"
+        },
+        {
+          "id": 104172,
+          "name": "Prithiva Topaz Fragment",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/0949ad6d7c3e8f3bd577b30f5f2aa283.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/446"
+        },
+        {
+          "id": 104321,
+          "name": "Guide to Transience",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/560265533039bb10bd5c776f85d914b4.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/123"
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/63a24b47087709c6a98bdff06c748150.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/194"
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/63ea68cedc49998266009ae04a82dd79.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/91"
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/07404aab6b0afa78286a38ea1f70f89b.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2684"
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/e3fa5b7168ad455158aa812db13b91d9.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2687"
+        },
+        {
+          "id": 104336,
+          "name": "Guide to Praxis",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/6cd3275b325388840b8239b03a38b5d9.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2690"
+        },
+        {
+          "id": 104348,
+          "name": "Guide to Contention",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b098bbd379a05fefda6e59dcacf4e8e7.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/6631"
+        },
+        {
+          "id": 104351,
+          "name": "Guide to Kindling",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/489bb2ef7a705feb69ea9e374d4ce404.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/6634"
+        },
+        {
+          "id": 104354,
+          "name": "Guide to Conflict",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7c35153f90364d02c80bd87323fea592.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/6637"
+        },
+        {
+          "id": 104366,
+          "name": "Guide to Charity",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/ae44b2c8f34c7de009f074a36459cd62.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11345"
+        },
+        {
+          "id": 104369,
+          "name": "Guide to Fortitude",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/329c050a11f93509778db724521be91a.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11348"
+        },
+        {
+          "id": 104372,
+          "name": "Guide to Glory",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/49c17985b5f79430cf0e3950cf4916a5.png",
+          "num": 3,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/11351"
+        },
+        {
+          "id": 104013,
+          "name": "Mystic Enhancement Ore",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8f5a55008fb5b959c359563220890b6f.png",
+          "num": 0,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1327"
+        },
+        {
+          "id": 105002,
+          "name": "Sanctifying Unction",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f8783369f7417e8f52d81747a3ea183e.png",
+          "num": 0,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1261"
+        },
+        {
+          "id": 202,
+          "name": "Mora",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fb7fc53d0cdd0ddeefda020fb16f92e7.png",
+          "num": 0,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/757"
+        }
+      ]
+    },
+    {
+      "id": 464,
+      "name": "Ley Line Overflow",
+      "description": "",
+      "type": "ActTypeDouble",
+      "abyss_detail": null,
+      "end_time": "2026-12-14T03:59:59",
+      "end_timestamp": 1797191999,
+      "exploration_detail": null,
+      "is_finished": false,
+      "start_time": "2026-12-07T04:00:00",
+      "start_timestamp": 1796587200,
+      "status": 2,
+      "strategy": "",
+      "stygian_detail": null,
+      "theater_detail": null,
+      "rewards": [],
+      "double_reward_detail": {
+        "remaining": 3,
+        "total": 3
+      }
+    },
+    {
+      "id": 470,
+      "name": "The Forge Realm's Temper: Endless Swarm",
+      "description": "",
+      "type": "ActTypeOther",
+      "abyss_detail": null,
+      "double_reward_detail": null,
+      "end_time": "2026-12-16T07:00:00",
+      "end_timestamp": 1797375600,
+      "exploration_detail": null,
+      "is_finished": false,
+      "start_time": "2026-11-04T07:00:00",
+      "start_timestamp": 1793746800,
+      "status": 2,
+      "strategy": "",
+      "stygian_detail": null,
+      "theater_detail": null,
+      "rewards": [
+        {
+          "id": 107021,
+          "name": "Lucky Coin",
+          "homepage_show": true,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/bddb5ec01f91494e65157d2201c2a165.png",
+          "num": 8000,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/3333"
+        }
+      ]
+    }
+  ],
+  "weapon_banners": [
+    {
+      "id": 244,
+      "name": "Weapon Event Wish",
+      "type": 2,
+      "end_time": "2026-12-15T14:59:59",
+      "end_timestamp": 1797317999,
+      "jump_url": "",
+      "pool_status": 2,
+      "start_time": "2026-11-24T18:00:00",
+      "start_timestamp": 1795514400,
+      "version": "7.2",
+      "characters": [],
+      "weapons": [
+        {
+          "id": 11519,
+          "name": "Lightbearing Moonshard",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6966dc8c/fa2ac4d5a0238fb674c44670652fc284.png",
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/9249"
+        },
+        {
+          "id": 15516,
+          "name": "Golden Frostbound Oath",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/69d58c7d/f2f6618938b4163623b68daf1b165fe0.png",
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/10547"
+        },
+        {
+          "id": 12427,
+          "name": "Portable Power Saw",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f849ee063b4aafdf78deae9ef0cbf39f.png",
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/4335"
+        },
+        {
+          "id": 15427,
+          "name": "Range Gauge",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/52be43b8c0cdd1fa06c1a756777a6e93.png",
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/4337"
+        },
+        {
+          "id": 11403,
+          "name": "Sacrificial Sword",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8d40dcb0e8e25ad6c5940095fa6984ab.png",
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2003"
+        },
+        {
+          "id": 13407,
+          "name": "Favonius Lance",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/2021"
+        },
+        {
+          "id": 14409,
+          "name": "Eye of Perception",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/811ff594eebe6cc05f12e02662803239.png",
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1980"
+        }
+      ]
+    }
+  ]
 }
