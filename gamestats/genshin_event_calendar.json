@@ -772,28 +772,6 @@
       ]
     },
     {
-      "id": 464,
-      "name": "Ley Line Overflow",
-      "description": "",
-      "type": "ActTypeDouble",
-      "abyss_detail": null,
-      "end_time": "2026-12-14T03:59:59",
-      "end_timestamp": 1797191999,
-      "exploration_detail": null,
-      "is_finished": false,
-      "start_time": "2026-12-07T04:00:00",
-      "start_timestamp": 1796587200,
-      "status": 2,
-      "strategy": "",
-      "stygian_detail": null,
-      "theater_detail": null,
-      "rewards": [],
-      "double_reward_detail": {
-        "remaining": 2,
-        "total": 3
-      }
-    },
-    {
       "id": 470,
       "name": "The Forge Realm's Temper: Endless Swarm",
       "description": "",
@@ -821,6 +799,28 @@
           "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/3333"
         }
       ]
+    },
+    {
+      "id": 464,
+      "name": "Ley Line Overflow",
+      "description": "",
+      "type": "ActTypeDouble",
+      "abyss_detail": null,
+      "end_time": "2026-12-14T03:59:59",
+      "end_timestamp": 1797191999,
+      "exploration_detail": null,
+      "is_finished": true,
+      "start_time": "2026-12-07T04:00:00",
+      "start_timestamp": 1796587200,
+      "status": 2,
+      "strategy": "",
+      "stygian_detail": null,
+      "theater_detail": null,
+      "rewards": [],
+      "double_reward_detail": {
+        "remaining": 0,
+        "total": 3
+      }
     }
   ],
   "weapon_banners": [
