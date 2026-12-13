@@ -480,9 +480,9 @@
         }
       ],
       "stygian_detail": {
-        "difficulty": 0,
+        "difficulty": 3,
         "icon": "",
-        "time_used": 0,
+        "time_used": 89,
         "unlocked": true,
         "disturbance_outbreak": {
           "max_progress": 0,
