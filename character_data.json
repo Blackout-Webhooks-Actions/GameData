@@ -4129,6 +4129,12 @@
                     "endDate": "2025-09-30",
                     "version": "6.0",
                     "wishType": "chronicled"
+                },
+                {
+                    "startDate": "2026-12-16",
+                    "endDate": "2027-01-05",
+                    "version": "7.3",
+                    "wishType": "event"
                 }
             ],
             "materials": [
@@ -7374,6 +7380,12 @@
                     "startDate": "2026-08-12",
                     "endDate": "2026-09-01",
                     "version": "7.0",
+                    "wishType": "event"
+                },
+                {
+                    "startDate": "2026-12-16",
+                    "endDate": "2027-01-05",
+                    "version": "7.3",
                     "wishType": "event"
                 }
             ],
