@@ -321,6 +321,71 @@
   "chronicled_banners": [],
   "events": [
     {
+      "id": 477,
+      "name": "A Study in Divergence",
+      "description": "Upon returning to Fontaine, you run into two old friends from the film industry who are researching a highly practical \"Graph Adversarial\" logic...",
+      "type": "ActTypeOther",
+      "abyss_detail": null,
+      "double_reward_detail": null,
+      "end_time": "2026-12-28T03:59:59",
+      "end_timestamp": 1798401599,
+      "exploration_detail": null,
+      "is_finished": false,
+      "start_time": "2026-12-18T10:00:00",
+      "start_timestamp": 1797559200,
+      "status": 2,
+      "strategy": "",
+      "stygian_detail": null,
+      "theater_detail": null,
+      "rewards": [
+        {
+          "id": 201,
+          "name": "Primogem",
+          "homepage_show": true,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a862d7fc50ffe15c045de4f6799a357b.png",
+          "num": 420,
+          "rarity": 5,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/3485"
+        },
+        {
+          "id": 105003,
+          "name": "Sanctifying Essence",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/072e0e7314f48321b34d056a6a1d8ef6.png",
+          "num": 0,
+          "rarity": 4,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1262"
+        },
+        {
+          "id": 104002,
+          "name": "Adventurer's Experience",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/3190775877db6975feb2aefdff7ef963.png",
+          "num": 0,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/303"
+        },
+        {
+          "id": 104013,
+          "name": "Mystic Enhancement Ore",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8f5a55008fb5b959c359563220890b6f.png",
+          "num": 0,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/1327"
+        },
+        {
+          "id": 202,
+          "name": "Mora",
+          "homepage_show": false,
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fb7fc53d0cdd0ddeefda020fb16f92e7.png",
+          "num": 0,
+          "rarity": 3,
+          "wiki_url": "https://wiki.hoyolab.com/pc/genshin/entry/757"
+        }
+      ]
+    },
+    {
       "id": 479,
       "name": "The Forge Realm's Temper: Game of Wits",
       "description": "",
@@ -414,25 +479,6 @@
           "progress": 0
         }
       }
-    },
-    {
-      "id": 477,
-      "name": "A Study in Divergence",
-      "description": "Upon returning to Fontaine, you run into two old friends from the film industry who are researching a highly practical \"Graph Adversarial\" logic...",
-      "type": "ActTypeOther",
-      "abyss_detail": null,
-      "double_reward_detail": null,
-      "end_time": null,
-      "end_timestamp": 0,
-      "exploration_detail": null,
-      "is_finished": false,
-      "start_time": null,
-      "start_timestamp": 0,
-      "status": 1,
-      "strategy": "",
-      "stygian_detail": null,
-      "theater_detail": null,
-      "rewards": []
     },
     {
       "id": 473,
